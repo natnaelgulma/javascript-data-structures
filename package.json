@@ -1,0 +1,49 @@
+{
+  "name": "js-data-structures-lib",
+  "version": "1.0.0",
+  "description": "A small, dependency-free JavaScript library implementing Stack, Queue and singly Linked List.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node examples/usage.js",
+    "example": "node examples/usage.js",
+    "example:stack": "node examples/stack-example.js",
+    "example:queue": "node examples/queue-example.js",
+    "example:list": "node examples/linked-list-example.js",
+    "interactive": "node examples/interactive.js",
+    "test": "node tests/smoke.js",
+    "verify": "node scripts/verify-package.js",
+    "prepublishOnly": "npm test && npm run verify"
+  },
+  "keywords": [
+    "data-structures",
+    "stack",
+    "queue",
+    "linked-list",
+    "javascript",
+    "education"
+  ],
+  "author": "Natnael Gulma Biratu <natnaelgulma254@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/natnaelgulma/javascript-data-structures.git"
+  },
+  "bugs": {
+    "url": "https://github.com/natnaelgulma/javascript-data-structures/issues"
+  },
+  "homepage": "https://github.com/natnaelgulma/javascript-data-structures#readme"
+}
