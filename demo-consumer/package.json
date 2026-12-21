@@ -1,0 +1,10 @@
+{
+  "name": "demo-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A separate Node.js project that installs and uses js-data-structures-lib.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
